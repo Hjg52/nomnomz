@@ -22,7 +22,6 @@
 NomNomz is live and ready to use in your browser or installed to your phone's home screen as a Progressive Web App (PWA):
 
 👉 **[https://nomnomz.app](https://nomnomz.app)**  
-*(Alternative access: [nomnomz.lovable.app](https://nomnomz.lovable.app))*
 
 ---
 
